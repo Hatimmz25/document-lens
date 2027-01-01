@@ -1,6 +1,7 @@
 # Document Lens
 
 <!-- demo -->
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://document-lens.streamlit.app/) · [**Live Demo**](https://document-lens.streamlit.app/)
 
 Search a PDF or text file, compare ranked passages and export the wording you want to cite. Each PDF result includes a page number so you can check the source before quoting it.
 
